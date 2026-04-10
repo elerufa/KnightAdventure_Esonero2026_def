@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Enemy
+  - Death
+  - Music
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - enemy
+  - enemyBarrier
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: 1
+    uniqueID: 947246919
+    locked: 0
+  - name: 2
+    uniqueID: 1841452583
+    locked: 0
+  - name: 3
+    uniqueID: 1421451519
+    locked: 0
+  - name: 4
+    uniqueID: 1265322085
+    locked: 0
+  - name: 5
+    uniqueID: 2275223885
+    locked: 0
+  - name: raggio
+    uniqueID: 3889419873
+    locked: 0
+  - name: 6
+    uniqueID: 4038238467
+    locked: 0
+  - name: 7
+    uniqueID: 893219745
+    locked: 0
+  - name: 8
+    uniqueID: 3602556651
+    locked: 0
+  - name: 9
+    uniqueID: 722788613
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: terzo piano
+    uniqueID: 4201668213
+    locked: 0
+  - name: secondoP PLayer
+    uniqueID: 429491705
+    locked: 0
+  - name: Ground
+    uniqueID: 3459351755
+    locked: 0
+  - name: PrimoPiano
+    uniqueID: 2835219713
+    locked: 0
+  - name: PrimoPrimo
+    uniqueID: 3266137487
+    locked: 0
+  - name: Primissimo
+    uniqueID: 2277583817
+    locked: 0
+  m_RenderingLayers:
+  - Default
